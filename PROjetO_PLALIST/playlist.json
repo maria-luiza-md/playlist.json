@@ -1,0 +1,53 @@
+{
+    "estilo":{
+        "mpb" : {
+            "Artistas" : {
+                "anavitoria" : {
+                     "musica" : "https://youtu.be/rOemX8-L2CI?si=O8em0m9RcKyk55hT",
+                    "sobre" : "anavitoria.txt"
+                },
+            
+                }
+            }
+        },
+        "rok" : {
+            "Artistas" : {
+                "Charlie Brown Jr" : {
+                    "musica" : "https://youtu.be/DzhwydXmtH4?si=nZpEY8QPKEjmtKyJ",
+                    "sobre" : "Chaarile Brown Jr.txt"
+                }
+            }
+        },
+        "sertanejo":{
+             "luan santana" : {
+            "Artistas" : {
+                "Sabotage" : {
+                    "musica" : "https://youtu.be/iyKRz-6U4Xw?si=3uy4T6AMUFS-UIRn",
+                    "sobre" : "luna santana.txt"
+        }
+       
+          },
+               
+          }
+          }
+ }
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
